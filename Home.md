@@ -7,9 +7,12 @@
 Works as preview on the home page. And if we click in one of the games, goes to the page of the game with more details.
 * Plot global with the number of total viewers.
 * Global stats (with big numbers).
+* Search bar for a game
+* Bubble chart ([d3.js tutorial](https://observablehq.com/@d3/bubble-chart)) : Number of viewers change with time series animation
 
 ### Game page
 * Plot global of the game (time series)
+* Plot domination of the game (number of this game/number total of viewers) in time series
 * Radar chart : 
 Characteristics :
 1. Number of streamers.
