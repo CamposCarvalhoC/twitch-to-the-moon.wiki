@@ -20,3 +20,7 @@ Characteristics :
 3. Mean relative delta of view per month : Mean percentage of change in viewers months by months.
 4. Mean average viewers.
 5. Average hours streamed/hours watched
+
+## Model web pages
+
+[Model [PDF]](maquette_twitch-to-the-moon.pdf)
