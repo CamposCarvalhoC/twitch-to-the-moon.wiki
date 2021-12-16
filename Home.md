@@ -4,9 +4,9 @@
 
 ### Home page
 * Plot global with the number of total viewers.
+* Plot top game with the number of total viewers.
 * Global stats (with big numbers).
 * Search bar for a game
-* Bubble chart ([d3.js tutorial](https://observablehq.com/@d3/bubble-chart)) : Number of viewers change with time series animation
 
 ### Game page
 * Plot global of the game (time series)
